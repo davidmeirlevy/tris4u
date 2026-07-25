@@ -1,0 +1,45 @@
+---
+description: tris4u Nuxt site — fork of tris4u.co.il blind-repair marketing pages
+alwaysApply: true
+---
+
+# tris4u project
+
+Hebrew RTL static marketing site for **משה מאיר — תיקון תריסים** in Tel Aviv.
+
+## Purpose
+
+Faithful **Nuxt fork** of https://tris4u.co.il. Initial scope is **content parity only** (5 pages). Design/UX improvements are separate tasks.
+
+## Stack
+
+- Nuxt 4, Vue 3
+- SSR default; SSG via `npm run generate` (prerender on all routes in `nuxt.config.ts`)
+- Repo: https://github.com/davidmeirlevy/tris4u
+- Sibling to secretary at `../secretary` — **not** committed inside secretary
+
+## Routes
+
+| Path | Page |
+|---|---|
+| `/` | Home |
+| `/prices` | מחירי התיקונים |
+| `/mitkapel` | Folding blinds guide |
+| `/hazaza` | Sliding blinds guide |
+| `/contact` | Contact |
+
+## Commands
+
+```bash
+npm run dev        # local dev
+npm run build      # SSR production build
+npm run generate   # static export (SSG)
+npm run preview    # preview production output
+```
+
+## Editing guidelines
+
+- Preserve Hebrew copy and RTL unless user requests changes
+- Keep URL paths stable (SEO / bookmarks from live site)
+- Styles live in `app/assets/css/tris4u.css`; layout in `app/layouts/default.vue`
+- Do not add features (forms, CMS, analytics) unless explicitly requested
