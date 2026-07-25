@@ -1,15 +1,44 @@
 <script setup lang="ts">
-import { pages } from '~/utils/site'
+import { pages, site } from '~/utils/site'
+
+const heroImage = '/images/mitkapel-folding-shutter.jpg'
 
 usePageSeo(pages['/mitkapel']!)
+
+useSeoMeta({
+  ogImage: `${site.url}${heroImage}`,
+  twitterImage: `${site.url}${heroImage}`,
+})
 </script>
 
 <template>
-  <article class="category-content">
-    <header class="page-header">
-      <h1>תריסים מתקפלים (תריסי גלילה)</h1>
-      <p class="page-header__lead">מדריך, טיפול ותיקון — מניסיון של שנים</p>
-    </header>
+  <div>
+    <section class="hero hero--split">
+      <div class="hero__content">
+        <h1 class="hero__title">תריסים מתקפלים (תריסי גלילה)</h1>
+        <p class="hero__lead">מדריך, טיפול ותיקון — מניסיון של שנים</p>
+        <p class="hero__price">
+          <span class="hero__price-amount">280 ₪</span>
+          לתריס מתקפל — מחיר סופי, כולל הכל
+        </p>
+        <div class="hero__actions">
+          <CallButton size="large" />
+          <CallButton variant="whatsapp" size="large" />
+        </div>
+      </div>
+      <div class="hero__media">
+        <img
+          :src="heroImage"
+          alt="מנגנון תריס מתקפל — חבל, רצועות וגלגלים לתיקון והחלפה"
+          width="1536"
+          height="1024"
+          fetchpriority="high"
+          decoding="async"
+        />
+      </div>
+    </section>
+
+    <article class="category-content">
 
     <section class="content-section">
       <h2>מהו תריס מתקפל?</h2>
@@ -95,4 +124,5 @@ usePageSeo(pages['/mitkapel']!)
       </div>
     </section>
   </article>
+  </div>
 </template>
