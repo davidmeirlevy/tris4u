@@ -1,31 +1,28 @@
 <script setup lang="ts">
-const title =
-  'משה מאיר - תיקון תריסים - תיקון תריסים במרכז תל אביב - תיקון תריסים בת"א'
-
-useHead({ title })
+import { site } from '~/utils/site'
 </script>
 
 <template>
   <div class="site-root">
-    <header>
-      <div class="block-box">
-        <h1 style="text-align: center">תריסי משה מאיר</h1>
-        <h2 style="text-align: center">
-          <NuxtLink to="/">תיקון תריסים</NuxtLink> בת"א
-        </h2>
+    <header class="site-header">
+      <div class="site-header__brand">
+        <h1>
+          <NuxtLink to="/">{{ site.shortName }}</NuxtLink>
+        </h1>
+        <p class="site-header__tagline">{{ site.tagline }}</p>
+      </div>
+      <div class="site-header__cta">
+        <CallButton size="large" />
+        <CallButton variant="whatsapp" />
       </div>
       <SiteNav />
     </header>
 
-    <main>
+    <main id="main-content">
       <slot />
     </main>
 
-    <div class="block-box">
-      <p style="text-align: center">
-        <strong>מתחייב להיות הוגן, אמין, זול וזריז</strong><br />
-        <strong>לא תיקנתי - לא שילמת!</strong>
-      </p>
-    </div>
+    <SiteFooter />
+    <StickyCallBar />
   </div>
 </template>

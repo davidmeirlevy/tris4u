@@ -2,7 +2,7 @@
 
 Static Hebrew marketing site for **משה מאיר — תיקון תריסים** (blind repair in Tel Aviv).
 
-This repo is a **Nuxt fork** of the live site at [tris4u.co.il](https://tris4u.co.il). The initial milestone is a faithful static clone; design and UX improvements come in later sessions.
+This repo is a **Nuxt fork** of the live site at [tris4u.co.il](https://tris4u.co.il). Content matches the original; UX and SEO are tuned for lead generation (click-to-call, WhatsApp, trust signals, per-page meta, JSON-LD, sitemap).
 
 ## Stack
 

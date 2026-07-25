@@ -1,25 +1,37 @@
 <script setup lang="ts">
-const title =
-  'משה מאיר - תיקון תריסים - תיקון תריסים במרכז תל אביב - תיקון תריסים בת"א'
+import { pages, site } from '~/utils/site'
 
-useHead({ title })
+usePageSeo(pages['/prices']!)
 </script>
 
 <template>
-  <div class="category-content">
-    <p>
-      <strong>כל תריס מתקפל</strong>, לא חשוב אם התריס הינו חלון או דלת יציאה
-      למרפסת.<br />
-      <strong>לא חשוב מה התקלקל</strong> - אם זה שלבים שנשברו, חבלים שנקרעו או
-      קפיץ מקולקל.
+  <article class="category-content">
+    <header class="page-header">
+      <h1>מחירי תיקון תריסים</h1>
+      <p class="page-header__lead">מחירים שקופים — בלי הפתעות ובלי תוספות</p>
+    </header>
+
+    <section class="price-card">
+      <h2>תריס מתקפל</h2>
+      <p class="price-card__amount">{{ site.priceLabel }}</p>
+      <p class="price-card__note">לתריס — כולל הכל</p>
+      <ul class="service-list">
+        <li>חלון או דלת יציאה למרפסת</li>
+        <li>שלבים שבורים, חבלים שנקרעו, קפיץ מקולקל — הכל באותו מחיר</li>
+        <li>מחיר סופי — <strong>אין תוספות באמצע העבודה</strong></li>
+      </ul>
+    </section>
+
+    <p class="content-highlight">
+      <strong>לא תיקנתי — לא שילמת!</strong>
     </p>
-    <p>&nbsp;</p>
-    <p><strong>המחיר הינו: 280 ש"ח לתריס, כולל הכל.</strong></p>
-    <p>&nbsp;</p>
-    <p>
-      המחיר הוא סופי, <strong>ואין תוספות באמצע העבודה!</strong><br />
-      לא תיקנתי - לא שילמת!
-    </p>
-    <p>לפניות בטלפון - ניתן להתקשר:<br />0506-90-90-95</p>
-  </div>
+
+    <section class="cta-panel">
+      <p>לתיאום ביקור והצעת מחיר לתריסי הזזה — התקשרו:</p>
+      <div class="hero__actions">
+        <CallButton size="large" />
+        <CallButton variant="whatsapp" size="large" />
+      </div>
+    </section>
+  </article>
 </template>

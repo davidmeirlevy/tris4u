@@ -1,0 +1,52 @@
+import { site, type PageSeo } from '~/utils/site'
+
+export function usePageSeo(page: PageSeo) {
+  const canonical = `${site.url}${page.path === '/' ? '' : page.path}`
+
+  useSeoMeta({
+    title: page.title,
+    description: page.description,
+    ogTitle: page.title,
+    ogDescription: page.description,
+    ogType: 'website',
+    ogLocale: 'he_IL',
+    ogUrl: canonical,
+    ogSiteName: site.shortName,
+    twitterCard: 'summary',
+    twitterTitle: page.title,
+    twitterDescription: page.description,
+  })
+
+  useHead({
+    link: [{ rel: 'canonical', href: canonical }],
+    script: [
+      {
+        type: 'application/ld+json',
+        innerHTML: JSON.stringify({
+          '@context': 'https://schema.org',
+          '@type': 'LocalBusiness',
+          name: site.name,
+          description: site.defaultDescription,
+          telephone: site.phoneTel,
+          url: site.url,
+          areaServed: {
+            '@type': 'GeoCircle',
+            geoMidpoint: {
+              '@type': 'GeoCoordinates',
+              latitude: 32.0853,
+              longitude: 34.7818,
+            },
+            geoRadius: '25000',
+          },
+          priceRange: `₪${site.price}`,
+          address: {
+            '@type': 'PostalAddress',
+            addressLocality: site.city,
+            addressRegion: site.area,
+            addressCountry: 'IL',
+          },
+        }),
+      },
+    ],
+  })
+}
