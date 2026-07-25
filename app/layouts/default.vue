@@ -5,17 +5,21 @@ import { site } from '~/utils/site'
 <template>
   <div class="site-root">
     <header class="site-header">
-      <div class="site-header__brand">
-        <h1>
-          <NuxtLink to="/">{{ site.shortName }}</NuxtLink>
-        </h1>
-        <p class="site-header__tagline">{{ site.tagline }}</p>
+      <div class="site-header__inner">
+        <div class="site-header__brand">
+          <NuxtLink to="/" class="site-header__logo">
+            <span class="site-header__name">{{ site.shortName }}</span>
+            <span class="site-header__tagline">{{ site.tagline }}</span>
+          </NuxtLink>
+        </div>
+
+        <SiteNav />
+
+        <div class="site-header__cta">
+          <CallButton />
+          <CallButton variant="whatsapp" />
+        </div>
       </div>
-      <div class="site-header__cta">
-        <CallButton size="large" />
-        <CallButton variant="whatsapp" />
-      </div>
-      <SiteNav />
     </header>
 
     <main id="main-content">
