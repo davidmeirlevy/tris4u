@@ -20,6 +20,7 @@
   --content-width: 960px;
   --header-height: 64px;
   --sticky-bar-height: 56px;
+  --layout-bg-image: url('/images/layout-residential-street.jpg');
 }
 
 *,
@@ -38,6 +39,13 @@ body {
 .site-root {
   font-family: Heebo, Verdana, Tahoma, sans-serif;
   min-height: 100vh;
+  background-color: #fff;
+  background-image:
+    linear-gradient(to bottom, rgb(255 255 255 / 93%) 0%, rgb(255 255 255 / 97%) 100%),
+    var(--layout-bg-image);
+  background-position: center top;
+  background-size: cover;
+  background-repeat: no-repeat;
 }
 
 .site-root main {
