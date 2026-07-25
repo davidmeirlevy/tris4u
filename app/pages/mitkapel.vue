@@ -83,6 +83,8 @@ usePageSeo(pages['/mitkapel']!)
       </p>
     </section>
 
+    <ExclusionsCallout />
+
     <section class="cta-panel">
       <h2>התריס המתקפל שלכם תקוע או קרוע?</h2>
       <p>280 ₪ לתריס — מחיר סופי, כולל הכל. לא תיקנתי — לא שילמת!</p>

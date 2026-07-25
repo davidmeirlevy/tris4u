@@ -16,7 +16,7 @@ export default defineNuxtConfig({
         {
           name: 'keywords',
           content:
-            'תיקון תריסים, תיקון תריסים במרכז, תריסים, תריסי הזזה, תיקון תריסים בתל אביב, תיקון תריסים תל אביב, תריסים מתקפלים, תיקון חלונות, משה מאיר',
+            'תיקון תריסים, תיקון תריסי גלילה ידניים, החלפת רצועות לתריס, תיקון מנגנוני תריס, תיקון חלונות הזזה מאלומיניום, תיקון מנעולים לחלונות הזזה, כיוון חלונות שנתקעים, תיקון תריסים בתל אביב, תריסים מתקפלים, משה מאיר',
         },
         { name: 'author', content: 'משה מאיר' },
         { name: 'robots', content: 'index, follow' },
@@ -32,5 +32,7 @@ export default defineNuxtConfig({
     '/mitkapel': { prerender: true },
     '/hazaza': { prerender: true },
     '/contact': { prerender: true },
+    '/shirutim': { prerender: true },
+    '/halonot-hazaza': { prerender: true },
   },
 })

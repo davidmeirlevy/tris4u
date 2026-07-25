@@ -71,6 +71,8 @@ usePageSeo(pages['/hazaza']!)
       </p>
     </section>
 
+    <ExclusionsCallout />
+
     <section class="cta-panel">
       <h2>צריכים תיקון לתריס הזזה?</h2>
       <p>התקשרו לייעוץ ותיאום ביקור — שירות בגוש דן.</p>

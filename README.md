@@ -7,16 +7,18 @@ This repo is a **Nuxt fork** of the live site at [tris4u.co.il](https://tris4u.c
 ## Stack
 
 - **Nuxt 4** — SSR by default
-- **SSG** — all five routes are prerendered (`routeRules` + `npm run generate`)
+- **SSG** — all seven routes are prerendered (`routeRules` + `npm run generate`)
 - **RTL Hebrew** — `dir="rtl"` and `lang="he"`
 
 ## Pages (match original URLs)
 
 | Route | Content |
 |---|---|
-| `/` | Home — services, flat 280 ₪ pricing |
+| `/` | Home — services, exclusions, flat 280 ₪ pricing |
+| `/shirutim` | Full service list — what Moshe does and does not do |
 | `/prices` | Pricing details |
-| `/mitkapel` | Folding blinds care guide |
+| `/mitkapel` | Manual rolling blinds — care guide and repair |
+| `/halonot-hazaza` | Aluminum sliding windows — locks, alignment, stuck windows |
 | `/hazaza` | Sliding blinds guide |
 | `/contact` | Phone and service area |
 

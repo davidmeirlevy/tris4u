@@ -2,8 +2,10 @@
 import { site } from '~/utils/site'
 
 const links = [
+  { to: '/shirutim', label: 'שירותים' },
   { to: '/prices', label: 'מחירים' },
   { to: '/mitkapel', label: 'תריס מתקפל' },
+  { to: '/halonot-hazaza', label: 'חלונות הזזה' },
   { to: '/hazaza', label: 'תריסי הזזה' },
   { to: '/contact', label: 'צור קשר' },
 ] as const

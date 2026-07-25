@@ -1,4 +1,5 @@
 import { site, type PageSeo } from '~/utils/site'
+import { offeredServices } from '~/utils/services'
 
 export function usePageSeo(page: PageSeo) {
   const canonical = `${site.url}${page.path === '/' ? '' : page.path}`
@@ -39,6 +40,19 @@ export function usePageSeo(page: PageSeo) {
             geoRadius: '25000',
           },
           priceRange: `₪${site.price}`,
+          hasOfferCatalog: {
+            '@type': 'OfferCatalog',
+            name: 'שירותי תיקון',
+            itemListElement: offeredServices.map((service, index) => ({
+              '@type': 'Offer',
+              position: index + 1,
+              itemOffered: {
+                '@type': 'Service',
+                name: service.title,
+                description: service.description,
+              },
+            })),
+          },
           address: {
             '@type': 'PostalAddress',
             addressLocality: site.city,

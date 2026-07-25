@@ -29,8 +29,12 @@ usePageSeo(pages['/contact']!)
         בלי תוספות.
       </p>
       <p>
+        <NuxtLink to="/shirutim">במה אני מתמחה ←</NuxtLink>
+        ·
         <NuxtLink to="/prices">ראו פרטי מחירים ←</NuxtLink>
       </p>
     </section>
+
+    <ExclusionsCallout />
   </article>
 </template>
