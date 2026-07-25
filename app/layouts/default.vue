@@ -22,6 +22,8 @@ import { site } from '~/utils/site'
       </div>
     </header>
 
+    <LayoutScene />
+
     <main id="main-content">
       <slot />
     </main>
