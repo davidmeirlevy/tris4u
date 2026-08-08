@@ -1,7 +1,11 @@
+<script setup lang="ts">
+import { site } from '~/utils/site'
+</script>
+
 <template>
   <ul class="trust-strip" aria-label="יתרונות השירות">
     <li class="trust-strip__item">
-      <strong>280 ₪</strong>
+      <strong>{{ site.priceLabelWithTotal }}</strong>
       <span>מחיר קבוע לתריס מתקפל</span>
     </li>
     <li class="trust-strip__item">

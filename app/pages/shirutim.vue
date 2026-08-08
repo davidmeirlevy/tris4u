@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { pages } from '~/utils/site'
+import { pages, site } from '~/utils/site'
 
 usePageSeo(pages['/shirutim']!)
 </script>
@@ -20,7 +20,7 @@ usePageSeo(pages['/shirutim']!)
     <section class="content-section">
       <h2>מחיר לתריס מתקפל</h2>
       <p>
-        לתיקון תריס גלילה ידני (מתקפל) — מחיר קבוע של 280 ₪ לתריס, כולל הכל: חבל,
+        לתיקון תריס גלילה ידני (מתקפל) — מחיר קבוע של {{ site.priceLabelWithTotal }} לתריס, כולל הכל: חבל,
         רצועות, שלבים, קפיץ. מחיר סופי, בלי תוספות.
       </p>
       <p>

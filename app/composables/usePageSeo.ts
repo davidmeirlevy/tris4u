@@ -39,7 +39,7 @@ export function usePageSeo(page: PageSeo) {
             },
             geoRadius: '25000',
           },
-          priceRange: `₪${site.price}`,
+          priceRange: `₪${site.priceWithVat}`,
           hasOfferCatalog: {
             '@type': 'OfferCatalog',
             name: 'שירותי תיקון',

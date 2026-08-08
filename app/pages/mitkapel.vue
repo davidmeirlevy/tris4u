@@ -18,7 +18,7 @@ useSeoMeta({
         <h1 class="hero__title">תריסים מתקפלים (תריסי גלילה)</h1>
         <p class="hero__lead">מדריך, טיפול ותיקון — מניסיון של שנים</p>
         <p class="hero__price">
-          <span class="hero__price-amount">280 ₪</span>
+          <span class="hero__price-amount">{{ site.priceLabelWithTotal }}</span>
           לתריס מתקפל — מחיר סופי, כולל הכל
         </p>
         <div class="hero__actions">
@@ -116,7 +116,7 @@ useSeoMeta({
 
     <section class="cta-panel">
       <h2>התריס המתקפל שלכם תקוע או קרוע?</h2>
-      <p>280 ₪ לתריס — מחיר סופי, כולל הכל. לא תיקנתי — לא שילמת!</p>
+      <p>{{ site.priceLabelWithTotal }} לתריס — מחיר סופי, כולל הכל. לא תיקנתי — לא שילמת!</p>
       <div class="hero__actions">
         <CallButton size="large" />
         <CallButton variant="whatsapp" size="large" />

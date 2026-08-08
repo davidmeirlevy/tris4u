@@ -1,3 +1,5 @@
+import { site } from '~/utils/site'
+
 export type OfferedService = {
   title: string
   description: string
@@ -8,7 +10,7 @@ export const offeredServices: OfferedService[] = [
   {
     title: 'תיקון תריסי גלילה ידניים',
     description:
-      'תריסים מתקפלים עם חבל — חלון או דלת למרפסת, עם ארגז או בלי. מחיר קבוע 280 ₪ לתריס.',
+      `תריסים מתקפלים עם חבל — חלון או דלת למרפסת, עם ארגז או בלי. מחיר קבוע ${site.priceLabelWithTotal} לתריס.`,
     link: '/mitkapel',
   },
   {

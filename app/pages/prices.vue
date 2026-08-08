@@ -13,7 +13,7 @@ usePageSeo(pages['/prices']!)
 
     <section class="price-card">
       <h2>תריס גלילה ידני (מתקפל)</h2>
-      <p class="price-card__amount">{{ site.priceLabel }}</p>
+      <p class="price-card__amount">{{ site.priceLabelWithTotal }}</p>
       <p class="price-card__note">לתריס — כולל הכל</p>
       <ul class="service-list">
         <li>תיקון תריסי גלילה ידניים — חלון או דלת למרפסת</li>

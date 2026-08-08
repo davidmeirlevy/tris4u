@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { pages } from '~/utils/site'
+import { pages, site } from '~/utils/site'
 
 usePageSeo(pages['/contact']!)
 </script>
@@ -25,7 +25,7 @@ usePageSeo(pages['/contact']!)
     <section class="content-section">
       <h2>לפני שמזמינים</h2>
       <p>
-        ודאו שהמחיר שמציעים לכם הוא סופי. אצלי — 280 ₪ לתריס מתקפל, כולל הכל,
+        ודאו שהמחיר שמציעים לכם הוא סופי. אצלי — {{ site.priceLabelWithTotal }} לתריס מתקפל, כולל הכל,
         בלי תוספות.
       </p>
       <p>

@@ -1,3 +1,7 @@
+const PRICE_BEFORE_VAT = 280
+const VAT_RATE = 0.18
+const PRICE_WITH_VAT = Math.round(PRICE_BEFORE_VAT * (1 + VAT_RATE))
+
 export const site = {
   name: 'משה מאיר — תיקון תריסים',
   shortName: 'תריסי משה מאיר',
@@ -8,13 +12,14 @@ export const site = {
   whatsapp: 'https://wa.me/972506909095',
   area: 'גוש דן',
   city: 'תל אביב',
-  price: 280,
-  priceLabel: '280 ₪',
+  price: PRICE_BEFORE_VAT,
+  priceWithVat: PRICE_WITH_VAT,
+  vatRate: VAT_RATE,
+  priceLabel: `${PRICE_BEFORE_VAT} ₪ + מע"מ`,
+  priceLabelWithTotal: `${PRICE_BEFORE_VAT} ₪ + מע"מ (${PRICE_WITH_VAT} ₪)`,
   url: 'https://tris4u.co.il',
-  defaultTitle:
-    'משה מאיר — תיקון תריסים בתל אביב | מחיר קבוע 280 ₪',
-  defaultDescription:
-    'משה מאיר — תיקון תריסי גלילה ידניים, החלפת רצועות, מנגנונים וחלונות הזזה מאלומיניום בגוש דן. לא מתקן תריסים חשמליים, תריסי חנויות או זגגות. 280 ₪ לתריס מתקפל.',
+  defaultTitle: `משה מאיר — תיקון תריסים בתל אביב | מחיר קבוע ${PRICE_BEFORE_VAT} ₪ + מע"מ`,
+  defaultDescription: `משה מאיר — תיקון תריסי גלילה ידניים, החלפת רצועות, מנגנונים וחלונות הזזה מאלומיניום בגוש דן. לא מתקן תריסים חשמליים, תריסי חנויות או זגגות. ${PRICE_BEFORE_VAT} ₪ + מע"מ (${PRICE_WITH_VAT} ₪) לתריס מתקפל.`,
 } as const
 
 export type PageSeo = {
@@ -27,7 +32,7 @@ export const pages: Record<string, PageSeo> = {
   '/': {
     title: 'משה מאיר — תיקון תריסים וחלונות הזזה | גוש דן',
     description:
-      'תיקון תריסי גלילה ידניים, החלפת רצועות, מנגנונים וחלונות הזזה מאלומיניום בגוש דן. לא תריסים חשמליים, לא תריסי חנויות, לא זגגות. 280 ₪ לתריס.',
+      `תיקון תריסי גלילה ידניים, החלפת רצועות, מנגנונים וחלונות הזזה מאלומיניום בגוש דן. לא תריסים חשמליים, לא תריסי חנויות, לא זגגות. ${PRICE_BEFORE_VAT} ₪ + מע"מ (${PRICE_WITH_VAT} ₪) לתריס.`,
     path: '/',
   },
   '/shirutim': {
@@ -43,15 +48,14 @@ export const pages: Record<string, PageSeo> = {
     path: '/halonot-hazaza',
   },
   '/prices': {
-    title: 'מחירי תיקון תריסים | 280 ₪ לתריס מתקפל — משה מאיר',
-    description:
-      'מחיר קבוע 280 ₪ לכל תריס מתקפל — חלון או דלת למרפסת. ללא תוספות באמצע העבודה. תיקון תריסים בתל אביב וגוש דן.',
+    title: `מחירי תיקון תריסים | ${PRICE_BEFORE_VAT} ₪ + מע"מ לתריס מתקפל — משה מאיר`,
+    description: `מחיר קבוע ${PRICE_BEFORE_VAT} ₪ + מע"מ (${PRICE_WITH_VAT} ₪) לכל תריס מתקפל — חלון או דלת למרפסת. ללא תוספות באמצע העבודה. תיקון תריסים בתל אביב וגוש דן.`,
     path: '/prices',
   },
   '/mitkapel': {
     title: 'תיקון תריסי גלילה ידניים | החלפת רצועות ומנגנונים — משה מאיר',
     description:
-      'תיקון תריסי גלילה ידניים (מתקפלים), החלפת רצועות וחבלים, תיקון מנגנוני תריס — 280 ₪ לתריס בגוש דן. לא תריסים חשמליים.',
+      `תיקון תריסי גלילה ידניים (מתקפלים), החלפת רצועות וחבלים, תיקון מנגנוני תריס — ${PRICE_BEFORE_VAT} ₪ + מע"מ (${PRICE_WITH_VAT} ₪) לתריס בגוש דן. לא תריסים חשמליים.`,
     path: '/mitkapel',
   },
   '/hazaza': {

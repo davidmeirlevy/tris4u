@@ -21,7 +21,7 @@ useSeoMeta({
           מאלומיניום — בגוש דן.
         </p>
         <p class="hero__price">
-          <span class="hero__price-amount">280 ₪</span>
+          <span class="hero__price-amount">{{ site.priceLabelWithTotal }}</span>
           לתריס גלילה ידני — מחיר סופי, כולל הכל
         </p>
         <div class="hero__actions">
@@ -53,7 +53,7 @@ useSeoMeta({
         <h2>מה כולל התיקון לתריס מתקפל?</h2>
         <p>
           לא משנה מה התקלקל — חבל קרוע, רצועות קרועות, שלבים שבורים, קפיץ שבור,
-          או כולם ביחד — המחיר הוא 280 ₪, כולל הכל.
+          או כולם ביחד — המחיר הוא {{ site.priceLabelWithTotal }}, כולל הכל.
         </p>
         <p>
           המחיר הוא סופי, אין תוספות באמצע העבודה.<br />
